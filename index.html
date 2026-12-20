@@ -7,32 +7,31 @@
   <meta name="theme-color" content="#f6f5f1">
   <title>Dillan Klug | Mechanical Engineering Portfolio</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  
   <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell nav-wrap">
-      <a class="wordmark" href="#top" aria-label="Dillan Klug home"><span class="monogram">DK<span>.</span></span><span class="wordmark-name">Dillan Klug</span></a>
+      <a class="wordmark" href="#top" aria-label="Dillan Klug home"><span class="wordmark-name">Dillan Klug</span></a>
       <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Menu <span aria-hidden="true">+</span></button>
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a>
       </nav>
-      <a class="nav-resume" href="assets/documents/Dillan-Klug-Resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
+      <a class="nav-resume" href="Dillan-Klug-Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
     </div>
   </header>
   <main id="main">
     <section class="hero shell" id="top">
       <div class="hero-text">
-        <p class="eyebrow"><span class="status-dot"></span> Mechanical engineering · Lincoln, NE</p>
-        <h1>Dillan<br>Klug<span class="accent">.</span></h1>
-        <p class="hero-lead">Designing systems.<br>Solving problems.<br>Building what works.</p>
+        <p class="eyebrow">Mechanical engineering · Lincoln, NE</p>
+        <h1>Dillan<br>Klug</h1>
         <p class="hero-description">Mechanical engineering student at the University of Nebraska–Lincoln with practical experience in mechanical design, BIM coordination, fabrication, and dynamic systems.</p>
-        <div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a><a class="button secondary" href="assets/documents/Dillan-Klug-Resume.pdf" target="_blank" rel="noopener">View résumé <span aria-hidden="true">↗</span></a></div>
+        <div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a><a class="button secondary" href="Dillan-Klug-Resume.pdf" target="_blank" rel="noopener">View resume <span aria-hidden="true">↗</span></a></div>
       </div>
       <a class="hero-project" href="aero-pendulum.html">
-        <div class="project-visual"><img src="assets/images/pendulum-cad.webp" alt="CAD model of the aero-pendulum, showing the complete assembly, pivot end, tube, motor mount, and base" fetchpriority="high"></div>
+        <div class="project-visual"><img src="pendulum-cad.webp" alt="CAD model of the aero-pendulum, showing the complete assembly, pivot end, tube, motor mount, and base" fetchpriority="high"></div>
         <div class="hero-project-meta"><div><p class="eyebrow">Featured project · MECH 350</p><h2>Aero-pendulum control system</h2></div><span class="round-arrow" aria-hidden="true">↗</span></div>
       </a>
     </section>
@@ -42,33 +41,42 @@
       <div><span class="info-label">Expected graduation</span><strong>May 2028</strong><span>Lincoln, Nebraska</span></div>
     </div></section>
     <section class="shell section" id="projects">
-      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2>Engineering projects<span class="accent">.</span></h2></div><p>From mechanical concepts and CAD assemblies to experimental modeling and feedback control.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2>Engineering projects</h2></div><p>From mechanical concepts and CAD assemblies to experimental modeling and feedback control.</p></div>
       <div class="project-grid">
         <article class="project-card feature-card">
-          <a href="aero-pendulum.html" class="feature-image"><img src="assets/images/closed-loop-comparison.webp" alt="Measured and simulated angle response during closed-loop PID control" loading="lazy"></a>
+          <a href="aero-pendulum.html" class="feature-image"><img src="closed-loop-comparison.webp" alt="Measured and simulated angle response during closed-loop PID control" loading="lazy"></a>
           <div class="card-content"><p class="eyebrow">Controls &amp; mechatronics · 2026</p><h3><a href="aero-pendulum.html">Aero-pendulum control system</a></h3><p>Developed linear and nonlinear system models, estimated physical parameters, tuned PID gains, and tested an Arduino-based feedback system.</p><div class="tags"><span>MATLAB</span><span>Simulink</span><span>Arduino</span><span>PID</span></div><a class="text-link" href="aero-pendulum.html">View case study <span aria-hidden="true">↗</span></a></div>
         </article>
-        <article class="project-card text-card">
-          <div class="card-content"><p class="eyebrow">Mechanical design · 2026</p><h3>Animatronic statue</h3><p class="project-client">UNL Theme Park Design Group / Escape Lincoln</p><p>Designed a magnet-activated mechanism that moves a statue's arms away from its face to reveal a hidden code.</p><details><summary>Design contribution <span aria-hidden="true">+</span></summary><p>Proposed the concept, independently modeled the complete assembly in SolidWorks, and assisted with bill of materials, fabrication, and installation.</p></details><div class="tags"><span>SolidWorks</span><span>Mechanism design</span><span>Fabrication</span></div></div>
+        <article class="project-card statue-card">
+          <a class="statue-card-image" href="animatronic-statue.html"><img src="statue-upper.webp" alt="Rendered close-up of the statue's actual SolidWorks mechanism" loading="lazy"></a>
+          <div class="card-content"><p class="eyebrow">Mechanical design · 2026</p><h3><a href="animatronic-statue.html">Animatronic statue</a></h3><p class="project-client">UNL Theme Park Design Group / Escape Lincoln</p><p>Designed a magnet-activated mechanism that moves a statue's arms away from its face to reveal a hidden code.</p><div class="tags"><span>SolidWorks</span><span>Mechanism design</span><span>Fabrication</span></div><a class="text-link" href="animatronic-statue.html">View case study <span aria-hidden="true">↗</span></a></div>
         </article>
-        <article class="project-card text-card">
-          <div class="card-content"><p class="eyebrow">Product design · 2026</p><h3>Themed sloth bear feeder</h3><p class="project-client">UNL Theme Park Design Group / Omaha's Henry Doorly Zoo and Aquarium</p><p>Created a precision mealworm-dispensing system for a themed termite mound, designed around maintainability, weather resistance, and animal enrichment.</p><details><summary>Design contribution <span aria-hidden="true">+</span></summary><p>Proposed and modeled the complete assembly in SolidWorks, addressing removability, impact resistance, easy loading, and fabrication requirements. Also assisted with materials planning and assembly.</p></details><div class="tags"><span>SolidWorks</span><span>Sheet metal</span><span>Design for assembly</span></div></div>
+        <article class="project-card statue-card">
+          <a class="statue-card-image" href="sloth-bear-feeder.html"><img src="zoo-overview.webp" alt="SolidWorks model of the feeder with a hopper above a circular distribution tray" loading="lazy"></a>
+          <div class="card-content">
+            <p class="eyebrow">Mechanical design · 2026</p>
+            <h3><a href="sloth-bear-feeder.html">Sloth bear feeder</a></h3>
+            <p class="project-client">UNL Theme Park Design Group / Omaha’s Henry Doorly Zoo and Aquarium</p>
+            <p>I designed a feeder that distributes mealworms from a single hopper to eight feeding ports in a themed termite mound.</p>
+            <div class="tags"><span>SolidWorks</span><span>Sheet metal</span><span>Design for assembly</span></div>
+            <a class="text-link" href="sloth-bear-feeder.html">View case study <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
       </div>
     </section>
     <section class="experience-section section" id="experience"><div class="shell">
-      <div class="section-heading"><div><p class="eyebrow">Industry experience</p><h2>Professional work<span class="accent">.</span></h2></div><p>Practical engineering experience on commercial and industrial construction projects.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">Industry experience</p><h2>Professional work</h2></div><p>Practical engineering experience on commercial and industrial construction projects.</p></div>
       <article class="job"><div class="job-meta"><p class="eyebrow">August 2024 – Present</p><h3>Kiewit</h3><p>Continental Fire Sprinkler Company<br>Omaha, Nebraska</p></div><div class="job-details"><h4>Drafting &amp; Design Intern</h4><p>Produce CAD/BIM sprinkler layouts, hydraulic calculations, and material lists. Independently manage assigned design scopes and coordinate revisions with engineering and field teams.</p>
       <div class="industry-projects"><article><h5>Mutual of Omaha Highrise</h5><span>Omaha, NE</span><p>Lead fire protection intern supporting BIM coordination, sprinkler layouts, and field revisions for the 677-foot tower.</p></article><article><h5>Memorial Stadium</h5><span>Lincoln, NE</span><p>Independently completed sprinkler layout, piping design, hydraulic calculations, and material lists for the East Electrical Room.</p></article><article><h5>Conagra Frozen Foods Facility</h5><span>Council Bluffs, IA</span><p>Designed major portions of sprinkler head layout and piping for an industrial manufacturing expansion.</p></article></div></div></article>
       <article class="job compact"><div class="job-meta"><p class="eyebrow">May 2024 – August 2024</p><h3>State Steel Supply</h3><p>Omaha, Nebraska</p></div><div class="job-details"><h4>Crane Operator / Laborer</h4><p>Operated overhead cranes to safely handle sheet metal of varying materials, gauges, and dimensions.</p></div></article>
     </div></section>
     <section class="shell section" id="about">
-      <div class="section-heading"><div><p class="eyebrow">Background</p><h2>About me<span class="accent">.</span></h2></div></div>
+      <div class="section-heading"><div><p class="eyebrow">Background</p><h2>About me</h2></div></div>
       <div class="about-grid"><div><p class="about-intro">I'm a mechanical engineering student who enjoys turning ideas into functional, manufacturable designs.</p><p>My experience connects academic analysis with hands-on design, including CAD modeling, fabrication, system testing, and professional BIM coordination. I am especially interested in the intersection of mechanical design, automation, and real-world engineering challenges.</p><h3 class="minor-heading">Education</h3><div class="education"><strong>University of Nebraska–Lincoln</strong><span>B.S. Mechanical Engineering · Expected May 2028</span></div><div class="education"><strong>Metropolitan Community College</strong><span>A.A. Liberal Arts / Academic Transfer · May 2024</span></div><h3 class="minor-heading">Activities &amp; achievements</h3><ul class="clean-list"><li>UNL Theme Park Design Group</li><li>Nebraska Engineering Student Council at Omaha</li><li>Co-founder, UNO Amateur Radio Club</li><li>UNO VEX Robotics Club</li><li>Eagle Scout · OSHA 10 Training</li></ul></div>
       <div class="skills-panel"><h3>Technical skills</h3><div class="skill-group"><h4>Design &amp; drafting</h4><div class="tags"><span>SolidWorks</span><span>AutoCAD</span><span>Autodesk Fusion</span><span>Navisworks</span><span>Bluebeam Revu</span></div></div><div class="skill-group"><h4>Analysis &amp; controls</h4><div class="tags"><span>MATLAB</span><span>Simulink</span><span>Arduino</span><span>System modeling</span><span>PID control</span></div></div><div class="skill-group"><h4>Engineering practice</h4><div class="tags"><span>3D modeling</span><span>2D drafting</span><span>BIM coordination</span><span>Fabrication</span><span>Hydraulic calculations</span></div></div>
-      <h3 class="minor-heading">Course certificates</h3><a class="cert" href="assets/documents/MATLAB-Onramp.pdf" target="_blank" rel="noopener"><span class="cert-mark" aria-hidden="true">M</span><span><strong>MATLAB Onramp</strong><small>MathWorks · Dec 2026</small></span><span aria-hidden="true">↗</span></a><a class="cert" href="assets/documents/Simulink-Onramp.pdf" target="_blank" rel="noopener"><span class="cert-mark" aria-hidden="true">S</span><span><strong>Simulink Onramp</strong><small>MathWorks · Dec 2026</small></span><span aria-hidden="true">↗</span></a></div></div>
+      <h3 class="minor-heading">Course certificates</h3><a class="cert" href="MATLAB-Onramp.pdf" target="_blank" rel="noopener"><span class="cert-mark" aria-hidden="true">M</span><span><strong>MATLAB Onramp</strong><small>MathWorks · Dec 2026</small></span><span aria-hidden="true">↗</span></a><a class="cert" href="Simulink-Onramp.pdf" target="_blank" rel="noopener"><span class="cert-mark" aria-hidden="true">S</span><span><strong>Simulink Onramp</strong><small>MathWorks · Dec 2026</small></span><span aria-hidden="true">↗</span></a></div></div>
     </section>
-    <section class="contact-section" id="contact"><div class="shell contact-grid"><div><p class="eyebrow">Get in touch</p><h2>Let's connect<span class="accent">.</span></h2><p>I'm interested in engineering opportunities, technical projects, and professional collaboration.</p></div><div class="contact-links"><a href="mailto:klugdillan@gmail.com"><span><small>Email</small>klugdillan@gmail.com</span><span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/dillan-klug/" target="_blank" rel="noopener"><span><small>LinkedIn</small>Dillan Klug</span><span aria-hidden="true">↗</span></a><a href="assets/documents/Dillan-Klug-Resume.pdf" target="_blank" rel="noopener"><span><small>Résumé</small>View PDF</span><span aria-hidden="true">↗</span></a></div></div></section>
+    <section class="contact-section" id="contact"><div class="shell contact-grid"><div><p class="eyebrow">Get in touch</p><h2>Let's connect</h2><p>I'm interested in engineering opportunities, technical projects, and professional collaboration.</p></div><div class="contact-links"><a href="mailto:klugdillan@gmail.com"><span><small>Email</small>klugdillan@gmail.com</span><span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/dillan-klug/" target="_blank" rel="noopener"><span><small>LinkedIn</small>Dillan Klug</span><span aria-hidden="true">↗</span></a><a href="Dillan-Klug-Resume.pdf" target="_blank" rel="noopener"><span><small>Resume</small>View PDF</span><span aria-hidden="true">↗</span></a></div></div></section>
   </main>
   <footer><div class="shell footer-inner"><p>© <span data-year>2026</span> Dillan Klug</p><a href="#top">Back to top ↑</a></div></footer>
 </body></html>

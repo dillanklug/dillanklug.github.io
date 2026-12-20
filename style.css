@@ -20,8 +20,6 @@ p{color:var(--body)}
 .site-header{position:sticky;top:0;z-index:30;background:rgba(246,245,241,.97);border-bottom:1px solid var(--line)}
 .nav-wrap{min-height:76px;display:flex;align-items:center;gap:32px}
 .wordmark{display:flex;gap:12px;align-items:center;font-weight:700;letter-spacing:-.025em;white-space:nowrap}
-.monogram{background:var(--dark);color:white;display:grid;place-content:center;width:44px;height:44px;border-radius:7px;letter-spacing:-.06em;font-size:20px;position:relative}
-.monogram span{display:inline;position:absolute;bottom:8px;right:6px;color:#e0a45b}
 .wordmark-name{font-size:16px}
 .site-nav{display:flex;gap:28px;margin-left:auto;font-size:14px;font-weight:600}
 .site-nav a,.text-link,.footer-inner a{transition:color .15s}
@@ -31,10 +29,9 @@ p{color:var(--body)}
 .menu-toggle{display:none;border:0;background:none;font-weight:700;color:var(--ink);cursor:pointer}
 .hero{display:grid;grid-template-columns:1fr 1.12fr;align-items:center;gap:70px;padding-block:80px 85px}
 .hero-text .eyebrow{margin-bottom:20px}
-.status-dot{display:inline-block;background:var(--accent);width:8px;height:8px;border-radius:50%;margin-right:6px}
-.hero h1{font-size:clamp(78px,9.6vw,145px);font-weight:800;letter-spacing:-.087em;line-height:.82;margin-left:-6px}
-.hero-lead{font-size:clamp(22px,2.5vw,31px);font-weight:650;letter-spacing:-.035em;line-height:1.19;margin-top:30px;color:var(--ink)}
-.hero-description{margin-top:18px;font-size:16px;max-width:465px}
+.hero h1{font-size:clamp(78px,9.6vw,145px);font-weight:800;letter-spacing:0;line-height:1.02;margin-left:0}
+
+.hero-description{margin-top:24px;font-size:16px;max-width:465px}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
 .button{padding:13px 19px;border:1px solid var(--ink);border-radius:5px;font-weight:700;font-size:14px;display:inline-flex;align-items:center;gap:16px;line-height:1.4;transition:background .2s,color .2s,transform .2s}
 .button:hover{transform:translateY(-2px)}
@@ -161,8 +158,8 @@ tr:last-child td{border-bottom:none}
  .site-nav a{padding:5px 0}
  .hero{grid-template-columns:1fr;gap:30px;padding-block:48px}
  .hero h1{font-size:clamp(76px,15vw,122px)}
- .hero-lead br{display:none}
- .hero-lead{max-width:420px}
+
+
  .hero-project{max-width:630px}
  .hero-description{max-width:590px}
  .identity-grid{grid-template-columns:1fr;gap:0;padding:12px 0}
@@ -183,7 +180,9 @@ tr:last-child td{border-bottom:none}
  .case-metrics>div{padding-inline:17px}
 }
 @media(max-width:540px){
- .wordmark-name{display:none}
+ .wordmark-name{font-size:15px}
+ .nav-wrap{gap:10px}
+ .nav-resume{padding:8px 10px}
  .hero h1{font-size:87px}
  .hero-project-meta{padding:18px}
  .hero-project-meta h2{font-size:18px}
@@ -203,3 +202,20 @@ tr:last-child td{border-bottom:none}
  .contact-links a{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Animatronic statue project */
+.statue-card-image{display:flex;align-items:center;justify-content:center;background:#fff;border-bottom:1px solid var(--line);aspect-ratio:16/10;overflow:hidden}
+.statue-card-image img{width:100%;height:100%;object-fit:contain;padding:12px;transition:transform .2s}
+.statue-card-image:hover img{transform:scale(1.03)}
+.statue-card .card-content{padding-top:24px}
+.statue-showcase{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.statue-view{margin:0;background:white;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.statue-view a{display:block}
+.statue-view img{width:100%;aspect-ratio:1/1;object-fit:contain;padding:15px}
+.statue-view figcaption{padding:13px 18px;border-top:1px solid var(--line)}
+.statue-detail img{background:white}
+@media(max-width:540px){.statue-showcase{grid-template-columns:1fr;gap:12px}.statue-view img{max-height:470px}}
+.statue-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.statue-detail-grid figure{margin:0 0 24px}
+.statue-detail-grid img{aspect-ratio:1/1;object-fit:contain}
+@media(max-width:540px){.statue-detail-grid{grid-template-columns:1fr}.statue-detail-grid figure{margin:0 0 16px}}
